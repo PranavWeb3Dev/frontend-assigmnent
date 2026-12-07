@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card details</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <a class="back-link" href="../index.html">← All cards</a>
+    <main class="page-shell">
+      <section class="card payment-card">
+        <div class="payment-mark" aria-hidden="true">💳</div>
+        <h1>Card details</h1>
+        <p class="intro">
+          Enter your card details to kick-start your free trial. Don’t worry,
+          you won’t be charged a dime until your free trial ends in
+          <strong>7 days.</strong>
+        </p>
+        <form onsubmit="event.preventDefault()">
+          <div class="payment-entry">
+            <span class="card-symbol">▤</span
+            ><input
+              type="text"
+              inputmode="numeric"
+              placeholder="Card number"
+              aria-label="Card number"
+            /><span>MM/YY</span><span>CVC</span>
+          </div>
+          <button class="primary-button" type="submit">
+            Start your 7-day free trial
+          </button>
+        </form>
+        <div class="secure">
+          <span class="lock">♙</span><span>Secure and encrypted</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

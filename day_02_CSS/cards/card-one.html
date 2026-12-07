@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Check your email</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <a class="back-link" href="../index.html">← All cards</a>
+    <main class="page-shell">
+      <section class="card email-card">
+        <img
+          class="illustration"
+          src="../assets/media/email-illustration.png"
+          alt="Purple illustration of a person running while holding a phone"
+        />
+        <h1>Check your email</h1>
+        <p class="email-copy">
+          Enter the 6-digit code we just sent to<br /><strong
+            >amy.smith@zest.com</strong
+          >
+          to continue.
+        </p>
+        <form onsubmit="event.preventDefault()">
+          <input
+            class="field otp"
+            type="text"
+            inputmode="numeric"
+            maxlength="6"
+            value="123659"
+            aria-label="Six-digit verification code"
+          /><button class="primary-button" type="submit">Continue</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

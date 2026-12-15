@@ -1,0 +1,387 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 30px 20px 0;
+}
+
+/* ---------- Header ---------- */
+header {
+  display: flex;
+  margin-bottom: 44px;
+}
+
+.av {
+  width: 285px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.ring {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  border: 1px solid #dbdbdb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring .pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid #dbdbdb;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info {
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.row > * {
+  margin-right: 8px;
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  margin: 0 4px 0 0;
+}
+
+.name-row {
+  margin-bottom: 20px;
+}
+
+.badge {
+  display: flex;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  height: 32px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #efefef;
+  color: #000;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:hover {
+  background: #e0e0e0;
+}
+
+.btn.p {
+  background: #0095f6;
+  color: #fff;
+}
+
+.btn.p:hover {
+  background: #1877f2;
+}
+
+.btn.i {
+  width: 32px;
+  padding: 0;
+}
+
+.opt {
+  display: flex;
+  padding: 8px;
+  border: 0;
+  background: none;
+  color: #000;
+  cursor: pointer;
+}
+
+/* ---------- Stats ---------- */
+.stats {
+  display: flex;
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.stats li {
+  margin-right: 40px;
+}
+
+.stats b {
+  font-weight: 600;
+}
+
+/* ---------- Bio ---------- */
+.bio .cat {
+  color: #737373;
+}
+
+.bio .t {
+  margin: 2px 0;
+}
+
+.bio a.lnk {
+  display: inline-flex;
+  align-items: center;
+  color: #00376b;
+  font-weight: 600;
+}
+
+.bio a.lnk svg {
+  margin-right: 4px;
+}
+
+.th {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 16px;
+  background: #efefef;
+  color: #737373;
+  font-size: 12px;
+}
+
+.th svg {
+  margin-right: 4px;
+}
+
+.fb {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  color: #737373;
+  font-size: 12px;
+}
+
+.fb .mini {
+  display: flex;
+  margin-right: 8px;
+}
+
+.fb .mini span {
+  width: 20px;
+  height: 20px;
+  margin-left: -8px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.fb .mini span:first-child {
+  margin-left: 0;
+}
+
+/* ---------- Highlights ---------- */
+.hl {
+  display: flex;
+  margin-bottom: 44px;
+}
+
+.hl a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 28px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hl .c {
+  width: 87px;
+  height: 87px;
+  margin-bottom: 8px;
+  border: 1px solid #dbdbdb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hl .c div {
+  width: 77px;
+  height: 77px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Tabs ---------- */
+.tabs {
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid #dbdbdb;
+}
+
+.tabs a {
+  display: flex;
+  padding: 16px 0;
+  margin: -1px 30px 0;
+  border-top: 1px solid transparent;
+  color: #737373;
+}
+
+.tabs a.on {
+  color: #000;
+  border-top-color: #000;
+}
+
+/* ---------- Post grid (flex) ---------- */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-bottom: 40px;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  width: 33%;
+  height: 0;
+  padding-bottom: 44%; /* 3:4 ratio */
+  margin-bottom: 3px;
+  overflow: hidden;
+}
+
+.tile svg.bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tile .ic {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  color: #fff;
+}
+
+.tile .ic svg {
+  margin-left: 6px;
+}
+
+.tile .cap {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 14px;
+  color: #fff;
+  font-size: 15px;
+  line-height: 19px;
+  font-weight: 700;
+}
+
+.tile:hover::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 735px) {
+  main {
+    padding: 16px 0 0;
+  }
+
+  header {
+    flex-wrap: wrap;
+    padding: 0 16px;
+    margin-bottom: 16px;
+  }
+
+  .av {
+    width: 90px;
+    margin-right: 20px;
+  }
+
+  .ring {
+    width: 90px;
+    height: 90px;
+  }
+
+  .ring .pic {
+    width: 80px;
+    height: 80px;
+  }
+
+  .ring .pic svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .stats li {
+    margin-right: 20px;
+  }
+
+  .hl {
+    padding: 0 16px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+  }
+
+  .hl .c {
+    width: 66px;
+    height: 66px;
+  }
+
+  .hl .c div {
+    width: 58px;
+    height: 58px;
+  }
+
+  .tabs a {
+    margin: -1px 0 0;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .tile .cap {
+    left: 6px;
+    right: 6px;
+    bottom: 8px;
+    font-size: 11px;
+    line-height: 14px;
+  }
+}

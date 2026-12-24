@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Check your email</title>
+    <link rel="stylesheet" href="../src/output.css" />
+</head>
+
+<body class="min-h-dvh bg-gray-50">
+
+    <a class="absolute left-6 top-6 text-sm font-medium text-gray-600 transition-colors hover:text-blue-600"
+        href="../index.html">
+        ← All cards
+    </a>
+
+    <main class="flex min-h-dvh items-center justify-center px-4 py-16">
+
+        <section class="w-full max-w-md rounded-2xl bg-white p-6 text-center shadow-sm sm:p-8">
+
+            <img class="mx-auto mb-6 w-48 object-contain" src="../assets/media/email-illustration.png"
+                alt="Purple illustration of a person running while holding a phone" />
+
+            <h1 class="mb-4 text-3xl font-semibold tracking-tight text-gray-900">
+                Check your email
+            </h1>
+
+            <p class="mb-6 text-base leading-7 text-gray-600">
+                Enter the 6-digit code we just sent to
+                <br />
+                <strong class="font-semibold text-gray-900">
+                    amy.smith@zest.com
+                </strong>
+                to continue.
+            </p>
+
+            <form class="flex flex-col gap-3" onsubmit="event.preventDefault()">
+
+                <input
+                    class="w-full rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-center text-lg font-medium tracking-[0.3em] text-gray-900 outline-none transition-all focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                    type="text" inputmode="numeric" maxlength="6" value="123659"
+                    aria-label="Six-digit verification code" />
+
+                <button
+                    class="w-full rounded-lg bg-blue-600 px-4 py-3 font-semibold text-white transition-all duration-300 hover:bg-blue-700 active:scale-[0.98]"
+                    type="submit">
+                    Continue
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

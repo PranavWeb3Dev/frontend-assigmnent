@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card details</title>
+    <link rel="stylesheet" href="../src/output.css" />
+</head>
+
+<body class="min-h-dvh bg-gray-50">
+
+    <a class="absolute left-6 top-6 text-sm font-medium text-gray-600 transition-colors hover:text-blue-600"
+        href="../index.html">
+        ← All cards
+    </a>
+
+    <main class="flex min-h-dvh items-center justify-center px-4 py-16">
+
+        <section class="w-full max-w-md rounded-2xl bg-white p-6 shadow-sm sm:p-8">
+
+            <div class="mb-5 text-center text-5xl" aria-hidden="true">
+                💳
+            </div>
+
+            <h1 class="mb-4 text-center text-3xl font-semibold tracking-tight text-gray-900">
+                Card details
+            </h1>
+
+            <p class="mb-6 text-center text-base leading-7 text-gray-600">
+                Enter your card details to kick-start your free trial. Don’t worry,
+                you won’t be charged a dime until your free trial ends in
+                <strong class="font-semibold text-gray-900">7 days.</strong>
+            </p>
+
+            <form class="flex flex-col gap-4" onsubmit="event.preventDefault()">
+
+                <div
+                    class="flex flex-wrap items-center rounded-xl border border-gray-200 bg-white px-4 py-3 transition-all duration-300 focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-100">
+
+                    <span class="mr-3 text-lg text-gray-500" aria-hidden="true">
+                        ▤
+                    </span>
+
+                    <input
+                        class="min-w-0 flex-1 bg-transparent text-sm text-gray-900 outline-none placeholder:text-gray-400"
+                        type="text" inputmode="numeric" placeholder="Card number" aria-label="Card number" />
+
+                    <span class="ml-3 text-sm text-gray-400">
+                        MM/YY
+                    </span>
+
+                    <span class="ml-3 text-sm text-gray-400">
+                        CVC
+                    </span>
+
+                </div>
+
+                <button
+                    class="w-full rounded-xl bg-blue-600 px-4 py-3 font-semibold text-white transition-all duration-300 hover:bg-blue-700 active:scale-[0.98]"
+                    type="submit">
+                    Start your 7-day free trial
+                </button>
+
+            </form>
+
+            <div class="mt-5 flex items-center justify-center gap-2 text-sm text-gray-500">
+
+                <span aria-hidden="true" class="text-gray-400">
+                    ♙
+                </span>
+
+                <span>Secure and encrypted</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+
+[
+  {
+    "id": 1,
+    "quote": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": 2,
+    "quote": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": 3,
+    "quote": "Small steps every day lead to big results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 4,
+    "quote": "Your future is created by what you do today.",
+    "author": "Robert Kiyosaki"
+  },
+  {
+    "id": 5,
+    "quote": "Don't watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson"
+  },
+  {
+    "id": 6,
+    "quote": "Great things are done by a series of small things brought together.",
+    "author": "Vincent van Gogh"
+  },
+  {
+    "id": 7,
+    "quote": "Focus on being productive instead of busy.",
+    "author": "Tim Ferriss"
+  },
+  {
+    "id": 8,
+    "quote": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney"
+  },
+  {
+    "id": 9,
+    "quote": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "id": 10,
+    "quote": "Action is the foundational key to all success.",
+    "author": "Pablo Picasso"
+  }
+]
